@@ -1,7 +1,7 @@
 # 👋 Hey there! Sanjay here, building scalable web experiences.
 
 ## 💫 About Me:
-👨🏽‍💻 Software Developer with 2+ years of experience, currently working as a **Frontend Developer at Qubryx Solutions**.<br>
+👨🏽‍💻 Software Developer with 2+ years of experience, currently working as a **SoftWare Engineer at Qubryx Solutions**.<br>
 ⚛️ Primarily working with **React.js, TypeScript**, and modern UI frameworks.<br>
 🧩 Experienced in **micro-frontend architecture**, state management, and API integrations.<br>
 📚 Continuously learning and improving in frontend performance, architecture, and best practices.<br>
@@ -35,7 +35,7 @@
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
 
 ---
 
